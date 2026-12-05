@@ -12,26 +12,26 @@ fruit = 'banana'
 email = 'runner@test.com'
 
 # (1) raw의 양쪽 공백을 지우는 식을 쓰세요. (답: 'Hello Python')
-cleaned = None
+cleaned = (raw.strip())
 
 # (2) (1)에서 만든 cleaned를 전부 대문자로 바꾸는 식을 쓰세요. (답: 'HELLO PYTHON')
-loud = None
+loud = (raw.strip().upper())
 
 # (3) fruit에 'a'가 몇 개 있는지 세는 식을 쓰세요. (답: 3)
-a_count = None
+a_count = (fruit.count('a'))
 
 # (4) fruit의 'a'를 전부 'o'로 바꾸는 식을 쓰세요. (답: 'bonono')
-changed = None
+changed = (fruit.replace('a', 'o'))
 
 # (5) email에 '@'가 들어 있는지 확인하는 식을 쓰세요. in 을 쓰세요. (답: True)
-has_at = None
+has_at = ('@' in email)
 
 # (6) email에서 '@'의 번호(인덱스)를 찾는 식을 쓰세요. 번호는 0부터 세요. (답: 6)
-at_index = None
+at_index = (email.find('@'))
 
 # (7) 도전! email에서 '@' 앞부분만 꺼내는 식을 쓰세요. (답: 'runner')
 #     (6)에서 구한 at_index와 슬라이싱을 같이 써 보세요.
-user_id = None
+user_id = (email[0:email.find('@')])
 
 # ───── 채점 코드 ─────
 # 여기부터는 채점용이에요. 지금은 읽지 않아도 돼요. (9장에서 배우는 '함수'로 만들었어요)

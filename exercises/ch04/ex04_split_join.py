@@ -12,23 +12,23 @@ sentence = '나는 매일 파이썬을 공부한다'
 score_text = '85 92'
 
 # (1) date를 '-' 기준으로 나누는 식을 쓰세요. (답: ['2026', '11', '04'])
-parts = None
+parts = (date.split('-'))
 
 # (2) (1)에서 만든 parts를 '/'로 이어 붙이는 식을 쓰세요. (답: '2026/11/04')
-slash_date = None
+slash_date = ('/'.join(parts))
 
 # (3) date에서 '-'를 모두 지운 문자열을 만드는 식을 쓰세요. (답: '20261104')
 #     방법이 두 가지 있어요: replace 또는 split + join
-compact = None
+compact = (''.join(parts))
 
 # (4) sentence를 띄어쓰기로 나눈 뒤, 두 번째 단어를 꺼내는 식을 쓰세요. (답: '매일')
-second_word = None
+second_word = (sentence.split()[1]) 
 
 # (5) score_text에 든 두 점수를 정수로 바꿔 더하는 식을 쓰세요. (답: 177)
 #     한 줄에 다 쓰기 어려우면 TODO 자리에 변수를 더 만들어도 돼요.
 # TODO
 
-score_sum = None
+score_sum = (int(score_text.split()[0]) + int(score_text.split()[1]))
 
 # ───── 채점 코드 ─────
 # 여기부터는 채점용이에요. 지금은 읽지 않아도 돼요. (9장에서 배우는 '함수'로 만들었어요)
