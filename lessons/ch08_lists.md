@@ -6,6 +6,8 @@
 
 ---
 
+> 🟢 **ex01, ex02, ex04, ex05 시작**
+
 ## 1. 리스트 만들기
 
 대괄호 `[ ]` 안에 값을 쉼표로 나눠서 넣어요.
@@ -282,7 +284,11 @@ print(nums)
 [10, 20, 30]
 ```
 
+> 🔴 **ex01, ex02, ex04, ex05 끝** → 바로 `ex01_min_max.py`, `ex02_average.py`, `ex04_sort.py`, `ex05_second_largest.py` 풀기
+
 ---
+
+> 🟢 **ex03, ex06 시작**
 
 ## 8. 리스트를 출력 모양에 맞추기
 
@@ -299,6 +305,8 @@ print(' '.join(map(str, nums)))     # 1 2 3
 - `' '.join(...)`: 4장의 `join`은 **문자열**만 합칠 수 있어서, `map(str, ...)`으로 먼저 글자로 바꿔요.
 
 둘 다 결과는 같아요. 처음에는 `print(*nums)`가 쉬워요.
+
+> 🔴 **ex03, ex06 끝** → 바로 `ex03_smaller_than.py`, `ex06_predict.md` 풀기
 
 ---
 

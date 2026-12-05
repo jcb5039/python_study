@@ -10,4 +10,4 @@
 #       대문자, 쉼표, 띄어쓰기, 느낌표까지 똑같아야 해요.
 
 # 아래에 코드를 쓰세요.
-print('hello, Python!')
+print('Hello, Python!')

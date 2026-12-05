@@ -1,5 +1,8 @@
 # 12장 문제 4: 합이 target인 두 수 (함수형, 시간 측정)
 #
+# 할 일: solution 함수의 `pass  # TODO` 줄을 지우고, 답을 return으로 돌려주는 코드를 쓰세요.
+# 읽는 법: [입출력 예]의 result가 solution이 return해야 하는 값이에요.
+#
 # 정수 리스트 nums와 정수 target이 주어져요.
 # 서로 다른 위치에 있는 두 수를 골라 더해서 target을 만들 수 있으면 True, 없으면 False를 return 하세요.
 #

@@ -6,6 +6,8 @@
 
 ---
 
+> 🟢 **ex01 시작**
+
 ## 1. 리스트 컴프리헨션: 한 줄로 리스트 만들기
 
 8장에서 이렇게 리스트를 만들었어요.
@@ -81,7 +83,11 @@ print([len(w) for w in words])                       # 길이들
 
 > ⚠️ 너무 길어지면 오히려 읽기 어려워요. 한 줄에 안 들어갈 만큼 복잡하면 그냥 `for`문으로 쓰세요.
 
+> 🔴 **ex01 끝** → 바로 `ex01_comprehension.py` 풀기
+
 ---
+
+> 🟢 **ex02 시작**
 
 ## 2. `enumerate`: 번호와 값을 같이
 
@@ -138,7 +144,11 @@ for name, score in zip(names, scores):
 
 > 💡 길이가 다르면 **짧은 쪽에 맞춰서** 멈춰요.
 
+> 🔴 **ex02 끝** → 바로 `ex02_enumerate_zip.py` 풀기
+
 ---
+
+> 🟢 **ex03 시작**
 
 ## 4. 2차원 리스트: 표 만들기
 
@@ -245,7 +255,11 @@ n, m = map(int, input().split())
 grid = [list(map(int, input().split())) for _ in range(n)]
 ```
 
+> 🔴 **ex03 끝** → 바로 `ex03_grid.py` 풀기
+
 ---
+
+> 🟢 **ex04, ex05 시작**
 
 ## 5. 정렬 기준 정하기: `key`
 
@@ -314,6 +328,8 @@ print(sorted(students, key=lambda s: (-s[1], s[0])))
 - `s[0]`: 점수가 같으면 이름 오름차순
 
 코딩테스트의 "정렬 문제"는 거의 다 이 모양이에요.
+
+> 🔴 **ex04, ex05 끝** → 바로 `ex04_sort_key.py`, `ex05_predict.md` 풀기
 
 ---
 
