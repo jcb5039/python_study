@@ -14,3 +14,9 @@
 # 힌트: 강의 7장 "패턴 1: 합계 구하기". range의 끝 번호에 주의하세요.
 
 # 아래에 코드를 쓰세요.
+
+N = int(input())
+temp = 0
+for i in range(1, N + 1):
+    temp += i
+print(temp)    

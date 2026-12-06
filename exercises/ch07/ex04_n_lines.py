@@ -18,3 +18,8 @@
 # 힌트: 강의 7장 "입력을 여러 줄 받기". 번호가 필요하니까 _ 대신 진짜 변수를 써요.
 
 # 아래에 코드를 쓰세요.
+N = int(input())
+for i in range(1, N + 1):
+    a, b = map(int, input().split())
+    print(f'Case #{i}: {a} + {b} = {a + b}')
+

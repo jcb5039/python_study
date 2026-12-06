@@ -17,3 +17,8 @@
 # 힌트: 강의 7장 "range의 세 가지 모양" + 강의 4장 "f-string"
 
 # 아래에 코드를 쓰세요.
+
+N = int(input())
+
+for i in range(1, 10):
+    print(f'{N} * {i} = {N * i}')

@@ -18,3 +18,16 @@
 # 힌트: 강의 7장 "break: 반복 당장 그만" + "패턴 1, 패턴 2"
 
 # 아래에 코드를 쓰세요.
+a = 0
+temp = 0
+while True:
+    n = int(input())
+    if n == 0:
+            break
+    temp += n
+    if n % 2 == 0:
+        a += 1
+    
+print(temp)
+print(a)        
+

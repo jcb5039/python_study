@@ -9,7 +9,7 @@ for i in range(2, 8, 2):
     print(i)
 ```
 
-내 예측:
+내 예측:2 4 6
 
 ## 2번
 
@@ -20,7 +20,7 @@ for i in range(4):
 print(total)
 ```
 
-내 예측:
+내 예측:6
 
 ## 3번
 
@@ -31,7 +31,7 @@ for i in range(3):
 print(total)
 ```
 
-내 예측 (힌트: total = 0 이 어디 있나요?):
+내 예측 (힌트: total = 0 이 어디 있나요?):2
 
 ## 4번
 
@@ -42,7 +42,7 @@ while n > 0:
 print(n)
 ```
 
-내 예측:
+내 예측:-2
 
 ## 5번
 
@@ -53,7 +53,7 @@ for i in range(1, 10):
     print(i)
 ```
 
-내 예측:
+내 예측:1 2 3
 
 ## 6번
 
@@ -64,7 +64,7 @@ for i in range(1, 6):
     print(i, end=' ')
 ```
 
-내 예측:
+내 예측:1 3 5
 
 ## 7번
 
@@ -76,7 +76,7 @@ for i in range(3):
 print(count)
 ```
 
-내 예측:
+내 예측:12
 
 ## 8번
 
@@ -85,7 +85,7 @@ for ch in 'hi':
     print(ch * 2)
 ```
 
-내 예측:
+내 예측:hh ii
 
 ---
 

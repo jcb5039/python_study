@@ -19,3 +19,8 @@
 # 힌트: 강의 7장 "별 찍기"와 "거꾸로 세려면". 반복문을 두 개 쓰면 돼요.
 
 # 아래에 코드를 쓰세요.
+N = int(input())
+for i in range(1, N + 1):
+    print('*' * i)
+for j in range(N - 1, 0, -1):
+    print('*' * j)    

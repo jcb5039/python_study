@@ -17,3 +17,13 @@
 # 힌트: 강의 7장 "while이 어울리는 예: 자릿수 다루기"
 
 # 아래에 코드를 쓰세요.
+N = int(input())
+
+count = 0
+total = 0
+while N > 0:
+    total += N % 10
+    N = N // 10
+    count += 1
+print(count)
+print(total)    
