@@ -14,3 +14,9 @@
 # 힌트: 강의 6장 "else: 아니면"
 
 # 아래에 코드를 쓰세요.
+
+num = int(input())
+if num % 2 == 0:
+    print('짝수')
+else:
+    print('홀수')    

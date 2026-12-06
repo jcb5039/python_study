@@ -24,3 +24,22 @@
 #       map(int, ...)을 쓰면 'Y'를 int로 바꾸다가 에러가 나요. 강의 5장 "한 줄에 여러 값 입력받기"
 
 # 아래에 코드를 쓰세요.
+age, a = input().split()
+age = int(age)
+if 8 <= age <= 13:
+    if a == 'Y':
+        print(4000)
+    else:
+        print(5000)    
+elif 14 <= age <= 19:
+    if a == 'Y':
+        print(7000)
+    else:
+        print(8000)    
+elif 20 <= age <= 64:
+    if a == 'Y':
+        print(11000)
+    else:
+        print(12000)
+else:    
+    print(0)

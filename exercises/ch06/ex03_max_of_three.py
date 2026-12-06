@@ -16,3 +16,10 @@
 # 힌트: 강의 6장 "조건 합치기". 같은 수가 있을 때(예: 5 5 3)도 생각해 보세요.
 
 # 아래에 코드를 쓰세요.
+A, B, C = map(int, input().split())
+if A >B and A > C:
+    print(A)
+elif B > C:
+    print(B)
+else:
+    print(C)        

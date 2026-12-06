@@ -19,3 +19,9 @@
 # 힌트: 강의 3장 "산술 연산자" + 강의 5장 "map으로 한 번에 바꾸기"
 
 # 아래에 코드를 쓰세요.
+A, B = map(int, input().split())
+print(A + B)
+print(A - B)
+print(A * B)
+print(A // B)
+print(A % B)

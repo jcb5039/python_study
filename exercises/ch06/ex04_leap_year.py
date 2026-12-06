@@ -22,3 +22,10 @@
 #       규칙을 "윤년인 경우" 두 가지로 정리해 보세요. (A 그리고 B) 또는 C
 
 # 아래에 코드를 쓰세요.
+year = int(input())
+if year % 4 == 0 and year % 100 != 0:
+    print(1)
+elif year % 400 == 0:
+    print(1)
+else:
+    print(0)        

@@ -17,3 +17,8 @@
 # 힌트: 강의 5장 "여러 줄 입력받기" + 강의 4장 "소수점 자릿수 정하기"
 
 # 아래에 코드를 쓰세요.
+
+name = input()
+a, b, c = map(int, input().split())
+X = (a+b+c) / 3
+print(f'{name}의 평균: {X:.2f}')

@@ -14,3 +14,5 @@
 # 힌트: 강의 5장 "map으로 한 번에 바꾸기"
 
 # 아래에 코드를 쓰세요.
+A, B = map(int, input().split())
+print(A + B)
