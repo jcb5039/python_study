@@ -17,3 +17,11 @@
 # 힌트: 강의 8장 "추가하고 빼기"(빈 리스트 + append), "리스트를 출력 모양에 맞추기"
 
 # 아래에 코드를 쓰세요.
+ 
+N, X = map(int, input().split())
+num = list(map(int, input().split()))
+s = []
+for i in range(N):
+    if num[i] < X:
+        s.append(num[i])
+print(*s)        

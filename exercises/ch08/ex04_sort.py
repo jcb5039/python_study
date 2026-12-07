@@ -19,3 +19,10 @@
 # 힌트: 이번에는 숫자가 한 줄에 하나씩이에요! 강의 8장 "한 줄에 숫자 하나씩, N줄" + "정렬하기"
 
 # 아래에 코드를 쓰세요.
+
+N = int(input())
+num = []
+for _ in range(N):
+    num.append(int(input()))
+print(*sorted(num))
+print(*sorted(num, reverse=True))

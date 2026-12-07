@@ -16,3 +16,8 @@
 # 힌트: 강의 8장 "코딩테스트 입력을 리스트로 받기" + "리스트에 쓰는 기본 기능"
 
 # 아래에 코드를 쓰세요.
+
+N = int(input())
+num = list(map(int, input().split()))
+print(min(num), max(num))
+    

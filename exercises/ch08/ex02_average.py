@@ -17,3 +17,14 @@
 # 힌트: 강의 8장 "리스트에 쓰는 기본 기능", "반복문으로 돌기" + 7장 "패턴 2: 개수 세기"
 
 # 아래에 코드를 쓰세요.
+
+N = int(input())
+
+score = list(map(int, input().split()))
+avg = sum(score) / N
+print(f'{avg:.2f}')
+count = 0
+for i in score:
+    if i > avg:
+        count += 1
+print(count)

@@ -19,3 +19,12 @@
 #       강의 8장 "정렬하기"(sorted는 원래 리스트를 그대로 둬요) + "리스트에 쓰는 기본 기능"(index)
 
 # 아래에 코드를 쓰세요.
+
+N = int(input())
+
+num = list(map(int, input().split()))
+
+s = sorted(num)
+
+second = s[-2]
+print(second, num.index(second) + 1)
