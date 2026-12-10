@@ -11,19 +11,22 @@
 # (1) 두 수 a, b를 받아서 합을 돌려주세요.
 #     add(3, 5) → 8
 def add(a, b):
-    pass  # TODO
+    return a + b
+print(add)
 
 
 # (2) 수 n을 받아서 제곱(n * n)을 돌려주세요.
 #     square(4) → 16
 def square(n):
-    pass  # TODO
+    return n * n
+
+
 
 
 # (3) 이름을 받아서 '안녕, 이름!' 문자열을 돌려주세요.
 #     greet('민지') → '안녕, 민지!'
 def greet(name):
-    pass  # TODO
+    return (f'안녕, {name}!')
 
 
 # ───── 채점 코드 ─────

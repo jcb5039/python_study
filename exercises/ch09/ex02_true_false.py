@@ -12,7 +12,7 @@
 #     is_even(4) → True
 #     도전: if 없이 한 줄로도 쓸 수 있어요. (비교식의 결과가 이미 True/False니까요)
 def is_even(n):
-    pass  # TODO
+    return n % 2 == 0
 
 
 # (2) 점수를 받아 학점 문자열을 돌려주세요. (6장 문제 2와 같은 기준)
@@ -20,13 +20,22 @@ def is_even(n):
 #     grade(85) → 'B'
 #     도전: elif와 else를 쓰지 말고 if와 return만으로 써 보세요.
 def grade(score):
-    pass  # TODO
+    if score >= 90:
+        return 'A'
+    elif score >= 80:
+        return 'B'
+    elif score >= 70:
+        return 'C'
+    elif score >= 60:
+        return 'D'
+    else:
+        return 'F'
 
 
 # (3) 나이(age)와 키(height)를 받아서, 12살 이상이고 키가 140 이상이면 True를 돌려주세요.
 #     can_ride(12, 140) → True
 def can_ride(age, height):
-    pass  # TODO
+    return age >= 12 and height >= 140
 
 
 # ───── 채점 코드 ─────

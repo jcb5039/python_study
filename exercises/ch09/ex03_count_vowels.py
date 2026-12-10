@@ -14,7 +14,11 @@
 
 
 def count_vowels(s):
-    pass  # TODO
+    count = 0
+    for i in s:
+        if i in 'aeiou':
+            count += 1
+    return count     
 
 
 # ───── 채점 코드 ─────

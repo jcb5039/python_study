@@ -11,13 +11,18 @@
 # (1) 리스트를 받아서 (가장 작은 값, 가장 큰 값)을 돌려주세요. min(), max()는 써도 돼요.
 #     min_max([3, 1, 2]) → (1, 3)
 def min_max(nums):
-    pass  # TODO
+    a = min(nums)
+    b = max(nums)
+    return a, b
+
 
 
 # (2) 초(seconds)를 받아서 (분, 초)를 돌려주세요.
 #     split_time(375) → (6, 15)
 def split_time(seconds):
-    pass  # TODO
+    a = seconds // 60
+    b = seconds % 60
+    return a, b
 
 
 # (3) 문자열을 받아서 (대문자 개수, 소문자 개수)를 돌려주세요. 다른 글자는 세지 않아요.
@@ -25,7 +30,14 @@ def split_time(seconds):
 #     힌트: 글자 ch가 대문자인지는 ch.isupper(), 소문자인지는 ch.islower() 로 알 수 있어요.
 #           (4장의 isdigit()과 같은 종류의 메서드예요)
 def count_case(s):
-    pass  # TODO
+    a = 0
+    b = 0
+    for i in s:
+        if i.isupper():
+            a += 1
+        elif i.islower():
+            b += 1
+    return a, b            
 
 
 # ───── 채점 코드 ─────

@@ -14,20 +14,26 @@
 # (1) 리스트의 합을 돌려주세요. 빈 리스트면 0이에요.
 #     my_sum([1, 2, 3]) → 6
 def my_sum(nums):
-    pass  # TODO
+    total = 0
+    for i in nums:
+        total += i
+    return total    
+    
 
 
 # (2) 리스트에서 가장 큰 값을 돌려주세요. 리스트는 비어 있지 않아요.
 #     my_max([3, 9, 2]) → 9
 def my_max(nums):
-    pass  # TODO
-
+    max = nums[0]
+    for i in nums:
+        if i > max:
+            max = i
+    return max        
 
 # (3) 리스트의 평균을 돌려주세요. 위에서 만든 my_sum을 써 보세요.
 #     my_average([1, 2, 3, 4]) → 2.5
 def my_average(nums):
-    pass  # TODO
-
+    return my_sum(nums) / len(nums)
 
 # ───── 채점 코드 ─────
 # 9장까지 배웠다면 이제 읽을 수 있어요! (try/except는 에러가 나도 멈추지 않게 하는 문법이에요)
