@@ -11,19 +11,27 @@
 # (1) 리스트에 서로 다른 값이 몇 개 있는지 돌려주세요.
 #     count_unique([5, 3, 5, 1, 3]) → 3
 def count_unique(nums):
-    pass  # TODO
+    count = set(nums)
+    return len(count)
 
 
 # (2) 중복을 없애고 작은 수부터 정렬한 리스트를 돌려주세요.
 #     unique_sorted([5, 3, 5, 1, 3]) → [1, 3, 5]
 def unique_sorted(nums):
-    pass  # TODO
+    count = set(nums)
+    count = sorted(count)
+    return count
+    
 
 
 # (3) 두 리스트에 모두 들어 있는 값만, 작은 수부터 정렬한 리스트로 돌려주세요.
 #     common([1, 2, 3, 4], [3, 4, 5]) → [3, 4]
 def common(a, b):
-    pass  # TODO
+    isa = set(a)
+    isb = set(b)
+    so = isa & isb
+    return sorted(so)
+    
 
 
 # ───── 채점 코드 ─────

@@ -18,7 +18,16 @@
 
 
 def not_finished(starters, finishers):
-    pass  # TODO
+    counts = {}
+    name = ''
+    for i in starters:
+        counts[i] = counts.get(i, 0) + 1
+    for j in finishers:
+            counts[j] = counts.get(j, 0) - 1    
+    for k in counts:
+         if counts[k] == 1:
+              name = k
+    return name
 
 
 # ───── 채점 코드 ─────

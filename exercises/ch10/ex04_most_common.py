@@ -17,8 +17,16 @@
 
 
 def most_common(s):
-    pass  # TODO
-
+    counts = {}
+    max = ''
+    max_count = 0
+    for i in s:
+        counts[i] = counts.get(i, 0) + 1
+    for j in counts:
+        if counts[j] > max_count:
+            max_count = counts[j]
+            max = j
+    return max
 
 # ───── 채점 코드 ─────
 # 9장까지 배웠다면 이제 읽을 수 있어요! (try/except는 에러가 나도 멈추지 않게 하는 문법이에요)

@@ -13,7 +13,12 @@
 
 
 def count_words(sentence):
-    pass  # TODO
+    counts = {}
+    for i in sentence.split():
+        counts[i] = counts.get(i, 0) + 1
+    return(counts)  
+print(count_words('나는 나는 파이썬'))  
+
 
 
 # ───── 채점 코드 ─────

@@ -15,7 +15,10 @@
 
 
 def cart_total(cart, prices):
-    pass  # TODO
+    total = 0
+    for i in cart:
+        total += prices.get(i, 0)
+    return total    
 
 
 # ───── 채점 코드 ─────
